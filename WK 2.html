@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+    <html lang="en">
+        <head>
+            <title>Week 2 - Enhanced HTML Elements</title>
+        </head>
+        <body>
+            <h2>Definition Lists</h2>
+            <dl>
+                <dt>Backend</dt>
+                <dd>A 'server' software that users do not interact with directly and where application logic resides.</dd>
+                <dt>Frontend</dt>
+                <dd>The presentation layer of software where users interact with.</dd>
+            </dl>
+            <h2>Nested Lists</h2>
+            <ul>
+                <li>Fruits
+                    <ol type="a">
+                        <li>Apple
+                            <ul>
+                                <li>Red Apple</li>
+                                <li>Green Apple</li>
+                            </ul>
+                        </li>
+                        <li>Banana</li>
+                        <li>Cherry</li>
+                    </ol>
+                </li>
+                <li>Vegetables
+                    <ol type="i">
+                        <li>Carrot</li>
+                        <li>Broccoli</li>
+                        <li>Spinach</li>
+                    </ol>
+                </li>
+            </ul>
+            <h2>Images</h2>
+            <img src="Cookies.jpg" alt="Picture of desk with cookies and a laptop." width="300" height="250">
+            <img src="https://images.pexels.com/photos/32822357/pexels-photo-32822357.jpeg" alt="Picture of a horse." width="300" height="250">
+            <h2>Video</h2>
+            <video controls width="350" height="200">
+                <source src="https://videos.pexels.com/video-files/3987730/3987730-hd_1920_1080_24fps.mp4" type="video/mp4">
+                Your browser does not support the video tag.
+            </video>
+
+            <h2>Audio</h2>
+            <audio controls>
+                <source src="kaestrings_rahama_live_official_video_mp3_21283.mp3" type="audio/mpeg">
+                Your browser does not support the audio element.
+        </audio>
+        <h2>Tables</h2>
+        <table border="1">
+            <thread>
+                <tr>
+                    <th>Header 1Fruit</th>
+                    <th>Header 2Color</th>
+                    <th>Header 3Price</th>
+                </tr>
+            </thread>
+            <tbody>
+                <tr>
+                    <td>Apple</td>
+                    <td>Red</td>
+                    <td>$1.00</td>
+                </tr>
+                <tr>
+                    <td>Banana</td>
+                    <td>Yellow</td>
+                    <td>$0.50</td>
+                </tr>
+                <tr>
+                    <td>Cherry</td>
+                    <td>Red</td>
+                    <td>$2.00</td>
+                </tr>
+        </table>
+        <h2>Forms</h2>
+        <form action="location" method="how" enctype="multipart/form-data" >
+         <label for="name">Name:</label>
+            <input type="text" id="name" name="name">
+            <br><br>
+            <label for="email">Email:</label>
+            <input type="email" id="email" name="email">
+             <br><br>
+            <label for="profile">Profie Picture:</label>
+            <input type="file" id="profile" name="profile">
+            <br><br>
+            <label for="bio">Bio:</label>
+                <textarea name="bio" id="bio" rows="4" cols="50"></textarea>
+                <br><br>
+             <label for="country">Country:</label>
+             <select id="country" name="country">
+                <option value="">Select a country</option>
+                <option value="us">United States</option>
+                <option value="ca">Canada</option>
+                <option value="uk">United Kingdom</option>
+        </form>
+        
+            </body>
+    </html>
